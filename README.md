@@ -1,4 +1,9 @@
-# Ultrashot Roulette
+# 🎁 Steal my mobile game
+
+**Ultrashot Roulette** — j'ai abandonné ce jeu. Il est à toi : prends-le,
+finis-le, publie-le.
+
+*I abandoned this game. It's yours: take it, finish it, ship it.*
 
 Un duel au tour par tour sur téléphone, **inspiré de Buckshot Roulette**.
 Deux joueurs, un fusil, des cartouches réelles et à blanc mélangées : à chaque
