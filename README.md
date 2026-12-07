@@ -1,62 +1,87 @@
 # 🎁 Steal my mobile game
 
-**Ultrashot Roulette** — j'ai abandonné ce jeu. Il est à toi : prends-le,
-finis-le, publie-le.
+**Ultrashot Roulette**: I abandoned this game. It's yours now. Take it,
+finish it, ship it.
 
-*I abandoned this game. It's yours: take it, finish it, ship it.*
+A turn-based mobile duel **inspired by Buckshot Roulette**. Two players share
+one shotgun, and the shells are a mix of live and blank rounds. Each turn,
+you shoot your opponent or yourself, and items help you guess what's in the
+chamber.
 
-Un duel au tour par tour sur téléphone, **inspiré de Buckshot Roulette**.
-Deux joueurs, un fusil, des cartouches réelles et à blanc mélangées : à chaque
-tour, tu tires sur l'adversaire ou sur toi-même, et des objets t'aident à
-deviner ce qui se trouve dans le canon.
-
-*A turn-based mobile duel inspired by Buckshot Roulette, made with Unity.
-Abandoned prototype, shared as open source for learning.*
+*🇫🇷 Version française plus bas.*
 
 <p align="center">
-  <img src="Captures/apercu.png" alt="Aperçu du jeu" width="300">
+  <img src="Captures/apercu.png" alt="Game preview" width="300">
 </p>
 
-## État du projet
+## Project status
 
-**Prototype abandonné**, jouable de bout en bout contre un bot sur PC (mode
-Play de Unity) et sur Android. Il n'est plus développé. Le code est partagé tel
-quel pour qu'on puisse le lire, le reprendre ou s'en inspirer.
+**Abandoned prototype.** It's playable from start to finish against a bot,
+on PC (Unity Play mode) and on Android. It's no longer being developed. The
+code is shared as is, so you can read it, reuse it or learn from it.
 
-## Ce qu'il y a dedans
+## What's inside
 
-- **7 objets** : loupe, menottes, soda, téléphone, inverseur, potion et
+- **7 items**: magnifying glass, handcuffs, soda, phone, inverter, potion and
   hypercharge.
-- **Un bot** qui joue sans tricher : il ne connaît que ce qu'un joueur saurait.
-- **Les règles séparées de l'affichage** (`Assets/Scripts/Core/`) : elles
-  n'utilisent pas Unity, ce qui permet de les tester sans lancer le jeu.
-- **Des outils de contrôle** (`Assets/Editor/`), dont `Endurance`, qui fait
-  jouer 5 000 parties bot contre bot pour vérifier que les règles tiennent.
+- **A bot** that plays fair: it only knows what a human player would know.
+- **Game rules kept separate from the display** (`Assets/Scripts/Core/`).
+  They don't use Unity, so you can test them without launching the game.
+- **Testing tools** (`Assets/Editor/`). One of them, `Endurance`, plays 5,000
+  bot-vs-bot games to check that the rules hold up.
 
-Les règles du jeu et la raison de chacune sont expliquées dans
-[`Documentation/GAMEPLAY.md`](Documentation/GAMEPLAY.md).
+The rules and the reasoning behind each one are in
+[`Documentation/GAMEPLAY.md`](Documentation/GAMEPLAY.md) (in French).
 
-## Lancer le projet
+> **Note:** the code, comments and docs are written in French.
 
-1. Installe **Unity 6000.3.21f1** (Unity 6) avec le module Android si tu veux
-   le construire pour téléphone.
-2. Ouvre ce dossier depuis Unity Hub.
-3. Ouvre la scène `Assets/Scenes/Partie.unity` et appuie sur **Play**.
+## Running the project
 
-## Ce qui n'est pas inclus
+1. Install **Unity 6000.3.21f1** (Unity 6). Add the Android module if you want
+   to build for phones.
+2. Open this folder from Unity Hub.
+3. Open the `Assets/Scenes/Partie.unity` scene and press **Play**.
 
-Les **sons** et les **visages de l'adversaire** ne sont pas dans ce dépôt, car
-leurs droits de redistribution ne sont pas clairs. Le jeu fonctionne sans eux :
-il se joue en silence, et l'adversaire garde des yeux simples.
+## What's not included
 
-Pour les remettre, ajoute tes propres fichiers ici :
+The **sounds** and the **opponent's faces** aren't in this repository,
+because their redistribution rights are unclear. The game runs without them:
+it plays silently, and the opponent keeps simple eyes.
 
-- `Assets/Resources/Sons/` : des `.wav` aux noms attendus par
-  `Assets/Scripts/Sons.cs` (par exemple `01_tir_reel.wav`).
-- `Assets/Resources/Visages/` : des `.png` aux noms attendus par
-  `Assets/Scripts/VisageAdverse.cs` (par exemple `defaut.png`).
+To add your own:
 
-## Licence
+- `Assets/Resources/Sons/`: `.wav` files with the names expected by
+  `Assets/Scripts/Sons.cs` (for example `01_tir_reel.wav`).
+- `Assets/Resources/Visages/`: `.png` files with the names expected by
+  `Assets/Scripts/VisageAdverse.cs` (for example `defaut.png`).
 
-Le code est sous licence [MIT](LICENSE). Ce projet n'est pas affilié à
-Buckshot Roulette ni à son créateur.
+## License
+
+The code is under the [MIT](LICENSE) license. This project isn't affiliated
+with Buckshot Roulette or its creator.
+
+---
+
+## 🇫🇷 En français
+
+**Ultrashot Roulette** : j'ai abandonné ce jeu. Il est à toi : prends-le,
+finis-le, publie-le.
+
+C'est un duel au tour par tour sur téléphone, **inspiré de Buckshot
+Roulette**. Deux joueurs, un fusil, des cartouches réelles et à blanc
+mélangées : à chaque tour, tu tires sur l'adversaire ou sur toi-même, et des
+objets t'aident à deviner ce qui se trouve dans le canon.
+
+- **État** : prototype abandonné, jouable de bout en bout contre un bot sur PC
+  et sur Android. Il n'est plus développé.
+- **Contenu** : 7 objets, un bot qui ne triche pas, des règles séparées de
+  l'affichage (`Assets/Scripts/Core/`) et des outils de contrôle
+  (`Assets/Editor/`).
+- **Lancer le projet** : installe Unity 6000.3.21f1, ouvre ce dossier depuis
+  Unity Hub, puis ouvre `Assets/Scenes/Partie.unity` et appuie sur **Play**.
+- **Non inclus** : les sons et les visages de l'adversaire, car leurs droits
+  ne sont pas clairs. Le jeu fonctionne sans eux. Pour les remettre, ajoute
+  tes propres fichiers dans `Assets/Resources/Sons/` et
+  `Assets/Resources/Visages/`.
+- **Licence** : MIT. Ce projet n'est pas affilié à Buckshot Roulette ni à son
+  créateur.
